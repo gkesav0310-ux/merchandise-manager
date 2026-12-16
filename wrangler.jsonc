@@ -1,0 +1,26 @@
+
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "merchandise-manager",
+  "main": "./worker/index.ts",
+  "compatibility_date": "2026-12-16",
+  "assets": {
+    "not_found_handling": "single-page-application",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "merchandise-manager-db",
+      "database_id": "13d60159-b7ba-4483-baa2-42d1da8bf566",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "observability": {
+    "logs": {
+      "enabled": true,
+      "invocation_logs": true
+    }
+  }
+}
