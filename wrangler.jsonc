@@ -10,13 +10,13 @@
     "run_worker_first": true
   },
   "d1_databases": [
-    {
-      "binding": "DB",
-      "database_name": "merchandise-manager-db",
-      "database_id": "13d60159-b7ba-4483-baa2-42d1da8bf566",
-      "migrations_dir": "migrations"
-    }
-  ],
+  {
+    "binding": "DB",
+    "database_name": "merchandise-manager-db",
+    "database_id": "88007d23-f1ce-4980-93f1-12804d4dca93",
+    "migrations_dir": "migrations"
+  }
+],
   "observability": {
     "logs": {
       "enabled": true,
