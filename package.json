@@ -18,12 +18,13 @@
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "^1.13.0",
-    "@cloudflare/workers-types": "5.20261214.1",
-    "typescript": "^5.7.2",
-    "vite": "^6.0.5",
-    "wrangler": "^4.0.0",
-    "@types/react": "^18.3.18",
-    "@types/react-dom": "^18.3.5"
-  }
+  "@cloudflare/vite-plugin": "^1.13.0",
+  "@cloudflare/workers-types": "5.20261214.1",
+  "typescript": "^5.7.2",
+  "vite": "^6.0.5",
+  "wrangler": "^4.0.0",
+  "@types/react": "^18.3.18",
+  "@types/react-dom": "^18.3.5",
+  "vite-plugin-pwa": "^0.21.2"
+}
 }
