@@ -90,13 +90,9 @@ CREATE TABLE IF NOT EXISTS sessions (
 );
 
 INSERT OR IGNORE INTO pitching_locations (id, name) VALUES
-  ('loc-vinaya-1', 'Vinaya 1'),
-  ('loc-vinaya-2', 'Vinaya 2'),
-  ('loc-pv', 'PV'),
-  ('loc-kc', 'KC'),
-  ('loc-krc', 'KRC'),
-  ('loc-sps', 'SPS'),
-  ('loc-arundathi', 'Arundathi'),
-  ('loc-ahalya', 'Ahalya'),
-  ('loc-sv', 'SV'),
+  ('loc-1', 'Location 1'),
+  ('loc-2', 'Location 2'),
+  ('loc-3', 'Location 3'),
+  ('loc-4', 'Location 4'),
+  ('loc-5', 'Location 5'),
   ('loc-other', 'Other');
